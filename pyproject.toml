@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genai-eval-noise-gate"
+version = "1.0.0"
+description = "Statistical LLM evaluation release gate auditing paired McNemar significance, regression asymmetry, and LLM-as-a-Judge bias."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Navyasri Amand", email = "navyawork8121@gmail.com"}]
+
+[tool.setuptools.packages.find]
+where = ["src"]
