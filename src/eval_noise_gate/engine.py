@@ -59,8 +59,10 @@ class EvalReport:
 def mcnemar_chi2(improvements: int, regressions: int) -> float:
     """Compute paired McNemar chi-square statistic."""
     discordant = improvements + regressions
-    # Bug in v0.1.0: omits Yates continuity correction and crashes on discordant == 0
-    return round(((improvements - regressions) ** 2) / discordant, 4)
+    if discordant == 0:
+        return 0.0
+    numerator = max(0.0, abs(improvements - regressions) - 1.0) ** 2
+    return round(numerator / discordant, 4)
 
 
 def required_sample_size(mde_pct: float, discordant_rate: float = 0.20) -> int:
