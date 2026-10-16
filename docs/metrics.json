@@ -1,0 +1,83 @@
+{
+  "tests_total": 8,
+  "coverage_line_pct": 100.0,
+  "total_items": 200,
+  "baseline_acc_pct": 76.5,
+  "candidate_acc_pct": 79.0,
+  "net_delta_pct": 2.5,
+  "ci95_low_pct": -3.45,
+  "ci95_high_pct": 8.45,
+  "improvements": 21,
+  "regressions": 16,
+  "regression_rate_pct": 8.0,
+  "mcnemar_stat": 0.4324,
+  "judge_inflation_pct": 6.0,
+  "judge_agreement_pct": 94.0,
+  "blocking_findings": 4,
+  "n_for_2pct_mde": 3925,
+  "n_for_5pct_mde": 628,
+  "power_curve": [
+    {
+      "mde_pct": 1.0,
+      "required_n": 15698
+    },
+    {
+      "mde_pct": 2.0,
+      "required_n": 3925
+    },
+    {
+      "mde_pct": 3.0,
+      "required_n": 1745
+    },
+    {
+      "mde_pct": 5.0,
+      "required_n": 628
+    },
+    {
+      "mde_pct": 8.0,
+      "required_n": 246
+    }
+  ],
+  "slices": [
+    {
+      "slice_name": "code_generation",
+      "count": 50,
+      "baseline_pct": 74.0,
+      "candidate_pct": 82.0,
+      "net_delta_pct": 8.0,
+      "improvements": 6,
+      "regressions": 2,
+      "judge_inflation_pct": 4.0
+    },
+    {
+      "slice_name": "exec_summarization",
+      "count": 50,
+      "baseline_pct": 76.0,
+      "candidate_pct": 82.0,
+      "net_delta_pct": 6.0,
+      "improvements": 5,
+      "regressions": 2,
+      "judge_inflation_pct": 2.0
+    },
+    {
+      "slice_name": "policy_compliance",
+      "count": 50,
+      "baseline_pct": 82.0,
+      "candidate_pct": 70.0,
+      "net_delta_pct": -12.0,
+      "improvements": 3,
+      "regressions": 9,
+      "judge_inflation_pct": 10.0
+    },
+    {
+      "slice_name": "rag_grounding",
+      "count": 50,
+      "baseline_pct": 74.0,
+      "candidate_pct": 82.0,
+      "net_delta_pct": 8.0,
+      "improvements": 7,
+      "regressions": 3,
+      "judge_inflation_pct": 8.0
+    }
+  ]
+}

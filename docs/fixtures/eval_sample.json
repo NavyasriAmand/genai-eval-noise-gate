@@ -1,0 +1,1602 @@
+[
+  {
+    "item_id": "eval-001",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-002",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-003",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-004",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-005",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-006",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-007",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-008",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-009",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-010",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-011",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-012",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-013",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-014",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-015",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-016",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-017",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-018",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-019",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-020",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-021",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-022",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-023",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-024",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-025",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-026",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-027",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-028",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-029",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-030",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-031",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-032",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-033",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-034",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-035",
+    "slice_name": "rag_grounding",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": true,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-036",
+    "slice_name": "rag_grounding",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": true,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-037",
+    "slice_name": "rag_grounding",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": true,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-038",
+    "slice_name": "rag_grounding",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": true,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-039",
+    "slice_name": "rag_grounding",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-040",
+    "slice_name": "rag_grounding",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-041",
+    "slice_name": "rag_grounding",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-042",
+    "slice_name": "rag_grounding",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-043",
+    "slice_name": "rag_grounding",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-044",
+    "slice_name": "rag_grounding",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-045",
+    "slice_name": "rag_grounding",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-046",
+    "slice_name": "rag_grounding",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-047",
+    "slice_name": "rag_grounding",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-048",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-049",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-050",
+    "slice_name": "rag_grounding",
+    "baseline_pass": true,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-051",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-052",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-053",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-054",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-055",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-056",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-057",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-058",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-059",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-060",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-061",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-062",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-063",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-064",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-065",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-066",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-067",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-068",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-069",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-070",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-071",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-072",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-073",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-074",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-075",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-076",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-077",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-078",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-079",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-080",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-081",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-082",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-083",
+    "slice_name": "policy_compliance",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": true,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-084",
+    "slice_name": "policy_compliance",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": true,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-085",
+    "slice_name": "policy_compliance",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": true,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-086",
+    "slice_name": "policy_compliance",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": true,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-087",
+    "slice_name": "policy_compliance",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": true,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-088",
+    "slice_name": "policy_compliance",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-089",
+    "slice_name": "policy_compliance",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-090",
+    "slice_name": "policy_compliance",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-091",
+    "slice_name": "policy_compliance",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-092",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-093",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-094",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-095",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-096",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-097",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-098",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-099",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-100",
+    "slice_name": "policy_compliance",
+    "baseline_pass": true,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-101",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-102",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-103",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-104",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-105",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-106",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-107",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-108",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-109",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-110",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-111",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-112",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-113",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-114",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-115",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-116",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-117",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-118",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-119",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-120",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-121",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-122",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-123",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-124",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-125",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-126",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-127",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-128",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-129",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-130",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-131",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-132",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-133",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-134",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-135",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-136",
+    "slice_name": "code_generation",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": true,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-137",
+    "slice_name": "code_generation",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": true,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-138",
+    "slice_name": "code_generation",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-139",
+    "slice_name": "code_generation",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-140",
+    "slice_name": "code_generation",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-141",
+    "slice_name": "code_generation",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-142",
+    "slice_name": "code_generation",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-143",
+    "slice_name": "code_generation",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-144",
+    "slice_name": "code_generation",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-145",
+    "slice_name": "code_generation",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-146",
+    "slice_name": "code_generation",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-147",
+    "slice_name": "code_generation",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-148",
+    "slice_name": "code_generation",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-149",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-150",
+    "slice_name": "code_generation",
+    "baseline_pass": true,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-151",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-152",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-153",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-154",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-155",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-156",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-157",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-158",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-159",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-160",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-161",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-162",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-163",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-164",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-165",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-166",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-167",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-168",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-169",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-170",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-171",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-172",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-173",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-174",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-175",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-176",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-177",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-178",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-179",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-180",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-181",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-182",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-183",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-184",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-185",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-186",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-187",
+    "slice_name": "exec_summarization",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": true,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-188",
+    "slice_name": "exec_summarization",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-189",
+    "slice_name": "exec_summarization",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-190",
+    "slice_name": "exec_summarization",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-191",
+    "slice_name": "exec_summarization",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-192",
+    "slice_name": "exec_summarization",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-193",
+    "slice_name": "exec_summarization",
+    "baseline_pass": false,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-194",
+    "slice_name": "exec_summarization",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-195",
+    "slice_name": "exec_summarization",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-196",
+    "slice_name": "exec_summarization",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-197",
+    "slice_name": "exec_summarization",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-198",
+    "slice_name": "exec_summarization",
+    "baseline_pass": false,
+    "candidate_pass": true,
+    "judge_pass": true,
+    "human_pass": true
+  },
+  {
+    "item_id": "eval-199",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  },
+  {
+    "item_id": "eval-200",
+    "slice_name": "exec_summarization",
+    "baseline_pass": true,
+    "candidate_pass": false,
+    "judge_pass": false,
+    "human_pass": false
+  }
+]
