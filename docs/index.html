@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>genai-eval-noise-gate | Statistical Eval Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="brand">genai-eval-noise-gate</div>
+    <div class="nav-links">
+      <a href="#simulator">Live Simulator</a>
+      <a href="#inspector">Slice Inspector</a>
+      <a href="#claims">Claims</a>
+      <a href="#adrs">ADRs</a>
+      <button id="themeToggle" class="btn-glass" type="button">Dark Glass</button>
+    </div>
+  </nav>
+  <main>
+    <section class="glass-card">
+      <span class="pill">GenAI Evaluation &amp; Release Gate</span>
+      <h1>A +2.5% eval bump on 200 items is noise when 16 previously passing cases regress.</h1>
+      <p class="lead">
+        Statistical LLM promotion gate auditing paired McNemar significance (Yates-corrected), 95% confidence intervals,
+        per-slice regression asymmetry, and LLM-as-a-Judge inflation against human gold labels.
+      </p>
+      <div class="kpi-grid">
+        <div class="kpi"><div class="kpi-label">Net Accuracy Delta</div><div class="kpi-value">+2.5%</div></div>
+        <div class="kpi"><div class="kpi-label">McNemar Chi2 (Crit 3.84)</div><div class="kpi-value">0.43</div></div>
+        <div class="kpi"><div class="kpi-label">Judge Inflation Bias</div><div class="kpi-value">+6.0%</div></div>
+        <div class="kpi"><div class="kpi-label">Test Line Coverage</div><div class="kpi-value">100.0%</div></div>
+      </div>
+      <div class="cli-bar">
+        <code id="cliCmd">PYTHONPATH=src python3 -m eval_noise_gate.cli --input docs/fixtures/eval_sample.json</code>
+        <button id="copyCli" class="btn-glass" type="button">Copy CLI</button>
+      </div>
+    </section>
+
+    <section id="simulator" class="glass-card">
+      <h2>Interactive Paired Eval Significance Simulator</h2>
+      <p class="lead">Drag paired flip counts and sample size to watch McNemar chi-square, 95% CI, and the release gate verdict update in real time.</p>
+      <div class="sim-grid">
+        <div>
+          <div class="slider-row">
+            <label><span>Eval Set Size (N)</span><span id="valN">200</span></label>
+            <input id="slN" type="range" min="50" max="600" value="200" step="10" />
+          </div>
+          <div class="slider-row">
+            <label><span>Improvements (Fail -&gt; Pass)</span><span id="valImp">21</span></label>
+            <input id="slImp" type="range" min="0" max="60" value="21" step="1" />
+          </div>
+          <div class="slider-row">
+            <label><span>Regressions (Pass -&gt; Fail)</span><span id="valReg">16</span></label>
+            <input id="slReg" type="range" min="0" max="40" value="16" step="1" />
+          </div>
+          <div class="live-bars">
+            <div style="font-size:0.84rem;font-weight:700;">Live Flip Ratio (Gains vs. Regressions)</div>
+            <div class="bar-track"><div id="barImp" class="bar-fill" style="background:#86BADA;width:57%;"></div></div>
+            <div class="bar-track"><div id="barReg" class="bar-fill" style="background:#DBAAD7;width:43%;"></div></div>
+          </div>
+        </div>
+        <div class="sim-out">
+          <div class="kpi"><div class="kpi-label">Net Accuracy Delta</div><div class="kpi-value" id="outDelta">+2.5%</div></div>
+          <div class="kpi"><div class="kpi-label">McNemar Chi2</div><div class="kpi-value" id="outChi2">0.43</div></div>
+          <div class="kpi"><div class="kpi-label">Regression Rate</div><div class="kpi-value" id="outRegRate">8.0%</div></div>
+          <div class="kpi"><div class="kpi-label">Promotion Verdict</div><div class="kpi-value" id="outGate">BLOCK (2)</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="inspector" class="glass-card">
+      <h2>Interactive Slice Flip &amp; Judge Bias Inspector</h2>
+      <div class="tabs">
+        <button class="filter-pill active" data-filter="all" type="button">All Slices (4)</button>
+        <button class="filter-pill" data-filter="regressed" type="button">Regressed Only</button>
+        <button class="filter-pill" data-filter="improved" type="button">Improved Only</button>
+      </div>
+      <table id="sliceTable">
+        <thead><tr><th>Slice</th><th>Baseline</th><th>Candidate</th><th>Net Delta</th><th>Flips (+/-)</th><th>Judge Bias</th></tr></thead>
+        <tbody><tr data-status="improved"><td><code>code_generation</code></td><td>74.0%</td><td>82.0%</td><td><strong>+8.0%</strong></td><td>+6 / -2</td><td>+4.0%</td></tr><tr data-status="improved"><td><code>exec_summarization</code></td><td>76.0%</td><td>82.0%</td><td><strong>+6.0%</strong></td><td>+5 / -2</td><td>+2.0%</td></tr><tr data-status="regressed"><td><code>policy_compliance</code></td><td>82.0%</td><td>70.0%</td><td><strong>-12.0%</strong></td><td>+3 / -9</td><td>+10.0%</td></tr><tr data-status="improved"><td><code>rag_grounding</code></td><td>74.0%</td><td>82.0%</td><td><strong>+8.0%</strong></td><td>+7 / -3</td><td>+8.0%</td></tr></tbody>
+      </table>
+    </section>
+
+    <section id="claims" class="glass-card">
+      <h2>Verified Experimental Claims</h2>
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="c1" type="button">Claim 1: Noise Floor</button>
+        <button class="tab-btn" data-tab="c2" type="button">Claim 2: Judge Bias</button>
+        <button class="tab-btn" data-tab="c3" type="button">Claim 3: Power Frontier</button>
+      </div>
+      <div id="c1" class="tab-panel active">
+        <p>Candidate accuracy rises from <strong>76.5%</strong> to <strong>79.0%</strong> (+2.5%), yet 95% CI spans <strong>[-3.45%, +8.45%]</strong> with McNemar chi2 = <strong>0.43</strong> (&lt; 3.84 critical value) and <strong>16</strong> regressions (8.0%).</p>
+      </div>
+      <div id="c2" class="tab-panel">
+        <p>Automated LLM-as-a-Judge evaluation agrees with human gold labels on <strong>94.0%</strong> of items but systematically inflates candidate pass rates by <strong>+6.0%</strong>, concentrated in <code>policy_compliance</code>.</p>
+      </div>
+      <div id="c3" class="tab-panel">
+        <p>Detecting a real 2.0% prompt improvement at 80% statistical power requires <strong>3925</strong> paired items, whereas a 5.0% jump requires <strong>628</strong> items.</p>
+        <table><thead><tr><th>Minimum Detectable Effect (MDE)</th><th>Required Eval Size (80% Power)</th></tr></thead><tbody><tr><td>1.0%</td><td><strong>15698</strong> paired items</td></tr><tr><td>2.0%</td><td><strong>3925</strong> paired items</td></tr><tr><td>3.0%</td><td><strong>1745</strong> paired items</td></tr><tr><td>5.0%</td><td><strong>628</strong> paired items</td></tr><tr><td>8.0%</td><td><strong>246</strong> paired items</td></tr></tbody></table>
+      </div>
+    </section>
+
+    <section id="adrs" class="glass-card">
+      <h2>Architecture &amp; Decision Records</h2>
+      <img class="evidence" src="evidence/eval_noise_gate_overview.png" alt="Eval noise gate overview chart" />
+      <details><summary>ADR-001: Paired McNemar Test With Yates Continuity Correction</summary><p>Uses Yates-corrected paired McNemar chi-square with zero-discordance guard to eliminate small-sample false promotions.</p></details>
+      <details><summary>ADR-002: Slice-Level Regression Asymmetry Cap</summary><p>Blocks releases when pass-&gt;fail regressions exceed 5.0% globally or any individual slice regresses by more than 5.0%.</p></details>
+      <details><summary>ADR-003: Audit LLM-as-a-Judge Inflation Against Human Gold Labels</summary><p>Triggers JUDGE_DRIFT_DETECTED whenever automated grader pass rate exceeds human gold accuracy by more than 4.0%.</p></details>
+    </section>
+  </main>
+  <footer>Built by Navyasri Amand &middot; Deterministic Python 3.12 + SQLite GenAI Eval Gate</footer>
+  <script>
+    const toggle = document.getElementById("themeToggle");
+    toggle.addEventListener("click", () => {
+      document.body.classList.toggle("dark-glass");
+      toggle.textContent = document.body.classList.contains("dark-glass") ? "Light Glass" : "Dark Glass";
+    });
+    document.getElementById("copyCli").addEventListener("click", (e) => {
+      navigator.clipboard.writeText(document.getElementById("cliCmd").textContent);
+      e.target.textContent = "Copied!";
+      setTimeout(() => (e.target.textContent = "Copy CLI"), 1400);
+    });
+    document.querySelectorAll(".tab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+        document.querySelectorAll(".tab-panel").forEach((p) => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.dataset.tab).classList.add("active");
+      });
+    });
+    document.querySelectorAll(".filter-pill").forEach((pill) => {
+      pill.addEventListener("click", () => {
+        document.querySelectorAll(".filter-pill").forEach((p) => p.classList.remove("active"));
+        pill.classList.add("active");
+        const f = pill.dataset.filter;
+        document.querySelectorAll("#sliceTable tbody tr").forEach((tr) => {
+          tr.style.display = (f === "all" || tr.dataset.status === f) ? "" : "none";
+        });
+      });
+    });
+    function updateSim() {
+      const n = Number(document.getElementById("slN").value);
+      const imp = Number(document.getElementById("slImp").value);
+      const reg = Number(document.getElementById("slReg").value);
+      document.getElementById("valN").textContent = n;
+      document.getElementById("valImp").textContent = imp;
+      document.getElementById("valReg").textContent = reg;
+      const delta = ((imp - reg) / n) * 100;
+      const disc = imp + reg;
+      const chi2 = disc === 0 ? 0 : Math.pow(Math.max(0, Math.abs(imp - reg) - 1), 2) / disc;
+      const regRate = (reg / n) * 100;
+      const pass = chi2 >= 3.8415 && delta > 0 && regRate <= 5.0;
+      document.getElementById("outDelta").textContent = (delta >= 0 ? "+" : "") + delta.toFixed(1) + "%";
+      document.getElementById("outChi2").textContent = chi2.toFixed(2);
+      document.getElementById("outRegRate").textContent = regRate.toFixed(1) + "%";
+      document.getElementById("outGate").textContent = pass ? "PROMOTE (0)" : "BLOCK (2)";
+      const tot = Math.max(1, disc);
+      document.getElementById("barImp").style.width = ((imp / tot) * 100).toFixed(0) + "%";
+      document.getElementById("barReg").style.width = ((reg / tot) * 100).toFixed(0) + "%";
+    }
+    ["slN", "slImp", "slReg"].forEach((id) => document.getElementById(id).addEventListener("input", updateSim));
+    updateSim();
+  </script>
+</body>
+</html>

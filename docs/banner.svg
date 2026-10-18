@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3E3868"/>
+      <stop offset="45%" stop-color="#9F99D1"/>
+      <stop offset="78%" stop-color="#86BADA"/>
+      <stop offset="100%" stop-color="#DBAAD7"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" rx="18" fill="url(#g)"/>
+  <text x="56" y="88" fill="#FFFFFF" font-family="Georgia, serif" font-size="38" font-weight="bold">genai-eval-noise-gate</text>
+  <text x="56" y="132" fill="#FFFFFF" font-family="sans-serif" font-size="18" opacity="0.95">Paired McNemar Significance, Regression Asymmetry, and LLM-as-a-Judge Bias Gate</text>
+  <text x="56" y="176" fill="#FFE3B3" font-family="monospace" font-size="14">Python 3.12 | SQLite Audit Views | Yates Continuity Correction | Zero External Dependencies</text>
+</svg>
